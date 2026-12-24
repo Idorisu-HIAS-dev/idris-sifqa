@@ -1,0 +1,13 @@
+.wrap { margin-top: 24px }
+.form { margin-top: 0 }
+.hp { position: absolute; left: -9999px; width: 1px !important; height: 1px; opacity: 0 }
+.note, .state { color: var(--mute); font-size: 13px }
+.state { margin-top: 22px }
+.list { list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 12px }
+.item { padding: 14px 16px; border-radius: 18px; background: var(--dark); border: 1px solid var(--edge) }
+.head { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 4px }
+.head time { color: var(--mute); font-size: 12px; white-space: nowrap }
+.item p, .head b { overflow-wrap: anywhere; min-width: 0 }
+.item p { white-space: pre-wrap }
+.fresh { animation: slideIn .7s cubic-bezier(.3, 1.6, .5, 1) backwards }
+@keyframes slideIn { from { opacity: 0; transform: translateY(-24px) scale(.96) } }

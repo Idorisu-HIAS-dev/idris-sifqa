@@ -1,0 +1,5 @@
+.wrap { max-width: 620px; margin: 48px auto 0; text-align: start }
+.head { font-size: 1.7rem; font-weight: 800; margin-bottom: 16px; text-align: center }
+.card.card { height: auto; min-height: 180px }
+.card .pic.pic { width: 38%; opacity: 1; background: #fff }
+.card .pic img { object-fit: contain; padding: 14px }
