@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { CERTS, SK, PROJECTS } from "@/lib/data";
+import { CERTS, SK} from "@/lib/data";
 import { Icon, Img, pad } from "./ui";
 import { useApp } from "./Shell";
 import s from "./Projects.module.css";
@@ -135,27 +135,7 @@ function Deck({ mode, kind }) {
   );
 }
 
-function Projects() {
-  const { lang, t } = useApp();
-  return (
-    <section className={s.wrap}>
-      <h2 className={s.head}>{t.pj}</h2>
-      {PROJECTS.map((x) => {
-        const [title, desc] = x[lang];
-        return (
-          <article className={"gc " + s.card} key={x.link}>
-            <div className="gt">
-              <h3>{title}</h3>
-              <p>{desc}</p>
-              <div className="gb"><span>{t.rm}</span><Arrow link={x.link} label={t.rm + ": " + title} /></div>
-            </div>
-            <div className={"gi " + s.pic}><Img src={x.image} alt={title} /></div>
-          </article>
-        );
-      })}
-    </section>
-  );
-}
+
 
 export default function CardsPage({ kind }) {
   const { t, md } = useApp();
@@ -176,7 +156,7 @@ export default function CardsPage({ kind }) {
         <button type="button" aria-pressed={mode === alt} onClick={() => change(alt)}>{c ? t.mdF : t.mdG}</button>
       </div>
       {mode === "grid" ? <Gallery /> : <Deck key={mode} mode={mode} kind={kind} />}
-      {!c && <Projects />}
+      
     </div>
   );
 }
